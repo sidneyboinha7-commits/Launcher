@@ -1,0 +1,8 @@
+{"temas":[
+ {"nome":"Neon","cor":"#FF2D95","fundo1":"#0D0221","fundo2":"#261447"},
+ {"nome":"Menta","cor":"#2EC4A6","fundo1":"#06201C","fundo2":"#14524A"},
+ {"nome":"Ouro","cor":"#C9A227","fundo1":"#0E0C08","fundo2":"#3D3318"},
+ {"nome":"Gelo","cor":"#4FA8E0","fundo1":"#16283A","fundo2":"#5C7F9E"},
+ {"nome":"Montanha","cor":"#0A84FF","fundo1":"#101935","fundo2":"#3A1C5C","imagem":"https://picsum.photos/id/29/1920/1080"},
+ {"nome":"Rio","cor":"#30D158","fundo1":"#041B2D","fundo2":"#2A6F5B","imagem":"https://picsum.photos/id/1015/1920/1080"}
+]}
